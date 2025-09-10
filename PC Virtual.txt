@@ -1,0 +1,5 @@
+Encender Pc: docker start windows
+
+Apagar Pc: docker stop windows
+
+Reiniciar Pc: docker restart windows
